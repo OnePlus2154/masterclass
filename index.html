@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Demo Project</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #0f172a;
+      color: #e5e7eb;
+    }
+    header {
+      padding: 40px 20px;
+      text-align: center;
+      background: linear-gradient(135deg, #6366f1, #22d3ee);
+      color: #020617;
+    }
+    section {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+    .card {
+      background: #020617;
+      border-radius: 12px;
+      padding: 24px;
+      margin-bottom: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,.4);
+    }
+    button {
+      background: #6366f1;
+      border: none;
+      color: white;
+      padding: 12px 20px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+    button:hover {
+      background: #4f46e5;
+    }
+    footer {
+      text-align: center;
+      padding: 30px 10px;
+      color: #94a3b8;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Демо‑проект</h1>
+    <p>Простой HTML‑сайт для GitHub Pages и Netlify</p>
+  </header>
+
+  <section>
+    <div class="card">
+      <h2>О проекте</h2>
+      <p>
+        Это демонстрационный сайт, сделанный <strong>чисто на HTML</strong>
+        (CSS встроен в файл). Подходит для проверки деплоя на GitHub и Netlify.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Как это работает</h2>
+      <ul>
+        <li>Один файл: <code>index.html</code></li>
+        <li>Без сборщиков и зависимостей</li>
+        <li>Открывается напрямую в браузере</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Интерактив (пример)</h2>
+      <p>Кнопка просто показывает, что сайт "живой" 🙂</p>
+      <button onclick="alert('Проект успешно работает!')">Нажми меня</button>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 • Demo HTML Project
+  </footer>
+
+</body>
+</html>
